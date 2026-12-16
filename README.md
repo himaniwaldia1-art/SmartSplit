@@ -1,0 +1,2 @@
+# SmartSplit
+Python-based expense
